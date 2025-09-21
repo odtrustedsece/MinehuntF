@@ -1,12 +1,12 @@
-# JgDiff
+# MinehuntF
 
 ## Introduction ##
-JgDiff is a webapp for one of my favourite games, 
+MinehuntF is a webapp for one of my favourite games, 
 [**League of Legends**](https://na.leagueoflegends.com/en-us/), with the goal of
 aiding players such that they see an increase in their percentage of victory.
 
 ## Features ##
-JgDiff is primarily used to calculate early game matchups in the roles of Top, Jungle,
+MinehuntF is primarily used to calculate early game matchups in the roles of Top, Jungle,
 Mid, Adc, and Support. This allows users to better understand their team's strength in
 early skirmishes whether they be 1v1s, 2v2s, etc. Not only that, but this information
 can be used to predict which lanes will have lane priority, of which is essential for
@@ -17,8 +17,8 @@ With this information, users can have confidence in their decision making and ad
 their early pathing and playstyle to ensure a dominant victory.
 
 ## Usage ##
-* Simply visit [**JgDiff**](http://branduong.pythonanywhere.com/champselect/) and select two champions and click "Calculate".
-* Wait for JgDiff to fetch results.
+* Simply visit [**MinehuntF**](http://branduong.pythonanywhere.com/champselect/) and select two champions and click "Calculate".
+* Wait for MinehuntF to fetch results.
 * Results will then be displayed onscreen!
 
 ## Future! ##
@@ -27,4 +27,4 @@ Korean and European servers soon.
 
 ## Credits ##
 ### Special Thanks ###
-  * Janet Jin : For reminding me to eat while working and celebrating the successful hosting of JgDiff after 12 hours. :(
+  * Janet Jin : For reminding me to eat while working and celebrating the successful hosting of MinehuntF after 12 hours. :(
